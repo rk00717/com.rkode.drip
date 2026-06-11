@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -814357958, guid: d69e07e36ad9cbb4dac9d8955941ca3f, type: 3}
+  m_Name: StoneWall
+  m_EditorClassIdentifier: 
+  paletteName: StoneWall
+  prefabs:
+  - {fileID: 100000, guid: 51ffdcced8a47e44989761520d635e1c, type: 3}
+  - {fileID: 100000, guid: fa3b02048a24d664488d83319b1987b9, type: 3}
+  - {fileID: 100000, guid: 3298c74ae9bf7ce4185ece13a4fcf2c0, type: 3}
+  - {fileID: 100000, guid: 938f16b890d5bc3489e324adbcc7d57b, type: 3}

@@ -1,0 +1,19 @@
+{
+  "name": "com.rkode.drip",
+  "displayName": "DRIP — Distributed Random Instance Placer",
+  "version": "0.1.0-alpha",
+  "unity": "2021.3",
+  "description": "Place and distribute prefabs across grids, surfaces, and paths. (Decorate levels quickly)",
+  "author": {
+    "name": "RKode Studio",
+    "url": "https://rkodestudio.com"
+  },
+  "type": "tool",
+  "hideInEditor": false,
+  "dependencies": {
+    "com.rkode.utils": "0.4.0"
+  },
+  "documentationUrl": "https://github.com/rk00717/com.rkode.drip#readme",
+  "changelogUrl": "https://github.com/rk00717/com.rkode.drip/blob/main/ChangeLog.md",
+  "licensesUrl": "https://github.com/rk00717/com.rkode.drip/blob/main/LICENSE"
+}

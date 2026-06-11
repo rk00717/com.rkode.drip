@@ -1,0 +1,8 @@
+{
+    "name": "RKode.DRIP",
+    "references": [
+        "RKode.Utils",
+        "RKode.Utils.Runtime",
+        "RKode.Utils.Editor"
+    ]
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -814357958, guid: d69e07e36ad9cbb4dac9d8955941ca3f, type: 3}
+  m_Name: Stamps
+  m_EditorClassIdentifier: 
+  paletteName: Stamps
+  prefabs:
+  - {fileID: 100000, guid: 14ee15aed8461804699945dce9707b5c, type: 3}
+  - {fileID: 100000, guid: 33ffafbb1284d96498ae0fd43aa19ec5, type: 3}
+  - {fileID: 100000, guid: 232ccc0ffa945864cad5c5fcfc4815b2, type: 3}
+  - {fileID: 100000, guid: 08d9ae5f4510fa546a8bbf3dbe5b9520, type: 3}
+  - {fileID: 100000, guid: e53245e9e654bb442baa306fc0193b98, type: 3}
+  - {fileID: 100000, guid: 932311abb025daa468e8122105e3e4bf, type: 3}
+  - {fileID: 100000, guid: b098e872a934afa4dba5631799cdcf08, type: 3}
+  - {fileID: 100000, guid: cbcf14451cee4324d9d21e04f93be094, type: 3}
+  - {fileID: 100000, guid: ec0ee293ca2e9a2408f2f1d0d90f8428, type: 3}
+  - {fileID: 100000, guid: 36c47092df7a2e64e9e3e9ea8c70e485, type: 3}
+  - {fileID: 100000, guid: d695dfec89a48d44aa8afac738b03ad6, type: 3}
+  - {fileID: 100000, guid: 6e46c38bbbf494c4693a5f565ff639e6, type: 3}
+  - {fileID: 100000, guid: 9de76bd4ceaf20048bfc1eaeb82cebe7, type: 3}
